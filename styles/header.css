@@ -1,0 +1,57 @@
+.header {
+  height: 95px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  border-bottom-color: rgb(235, 235, 235);
+  z-index: 100;
+}
+
+.name {
+    font-size: 24px;
+    font-family: Arial;
+    margin-left: 50px;
+
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+
+.copy-icon {
+    width: 20px;
+    margin-left: 10px;
+}
+
+
+
+.right-section {
+    width: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.right-section button {
+    color: white;
+    background-color: rgb(245, 126, 34);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: Arial;
+    font-size: 24px;
+    border-radius: 5px;
+    border-style: none;
+    }
